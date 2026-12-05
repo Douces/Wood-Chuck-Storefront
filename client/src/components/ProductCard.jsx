@@ -1,19 +1,18 @@
 import './ProductCard.css';
 
-function ProductCard({ product }) {
+function ProductCard({ product, onSelect }) {
   return (
-    <article className="product-card">
-      {product.imageUrl ? (
-        <img src={product.imageUrl} alt={product.name} />
-      ) : (
-        <div className="product-image-placeholder">Photo coming soon</div>
-      )}
-
-      <div className="product-info">
-        <h2>{product.name}</h2>
-        <p>{product.description}</p>
-      </div>
-    </article>
+    <button
+      type="button"
+      className="product-card"
+      onClick={() => onSelect(product)}
+    >
+      <img src={product.images[0]} alt={product.name} />
+      <span className="product-info">
+        <span className="product-name">{product.name}</span>
+        <span className="product-description">{product.description}</span>
+      </span>
+    </button>
   );
 }
 
