@@ -11,7 +11,7 @@ function Gallery() {
     <section>
       <h1 className="page-title">Product Gallery</h1>
       <p className="page-intro">
-        A look at some of the I built by hand for other customers. Have something in mind?
+        A look at some of the projects I built by hand for other customers. Have something in mind?
         Send in a project request!
       </p>
 

@@ -58,9 +58,19 @@
 }
 
 .header-account {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 40px;
   height: 40px;
   border-radius: 50%;
   background: var(--bark);
   border: 2px solid var(--oak);
+  color: var(--cream);
+}
+
+.header-account svg {
+  width: 90%;
+  height: 90%;
+  fill: currentColor;
 }

@@ -1,5 +1,5 @@
-import { NavLink } from 'react-router-dom';
-import './Header.css';
+import { NavLink } from "react-router-dom";
+import "./Header.css";
 
 function Header() {
   return (
@@ -7,12 +7,19 @@ function Header() {
       <div className="site-title">Wood Chuck</div>
 
       <nav className="site-nav">
-        <NavLink to="/" end>Home</NavLink>
+        <NavLink to="/" end>
+          Home
+        </NavLink>
         <NavLink to="/gallery">Gallery</NavLink>
         <NavLink to="/request">Request a Project</NavLink>
       </nav>
 
-      <div className="header-account" aria-label="Account"></div>
+      <div className="header-account" role="img" aria-label="Account">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="8" r="4" />
+          <path d="M4 21a8 8 0 0 1 16 0z" />
+        </svg>
+      </div>
     </header>
   );
 }
