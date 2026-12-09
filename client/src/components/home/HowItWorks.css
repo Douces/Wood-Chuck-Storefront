@@ -1,0 +1,44 @@
+.how-it-works {
+  padding: 4rem 1.5rem;
+  background: var(--cream);
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.step {
+  padding: 1.5rem;
+  background: var(--parchment);
+  border: 2px solid var(--oak);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.step-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: var(--walnut);
+  color: var(--cream);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.step h3 {
+  margin: 0 0 0.5rem;
+  color: var(--walnut);
+}
+
+.step p {
+  margin: 0;
+}

@@ -1,0 +1,34 @@
+.hero {
+  padding: 6rem 1.5rem;
+  background: linear-gradient(135deg, var(--walnut), var(--bark));
+  /*
+  ADD THIS LINE WITH IMAGE LATER FOR HERO BACKGROUND
+  background: linear-gradient(rgba(62, 39, 35, 0.75), rgba(62, 39, 35, 0.75)),
+  url('/images/hero.jpg') center / cover; 
+  */
+  color: var(--cream);
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1.15;
+}
+
+.hero p {
+  margin: 0 0 2rem;
+  font-size: 1.15rem;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
