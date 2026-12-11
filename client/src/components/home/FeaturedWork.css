@@ -1,0 +1,14 @@
+.featured-work {
+  padding: 4rem 1.5rem;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.featured-footer {
+  margin-top: 2.5rem;
+  text-align: center;
+}
