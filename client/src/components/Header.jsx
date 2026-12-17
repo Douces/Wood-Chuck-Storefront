@@ -1,15 +1,16 @@
-import { NavLink } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import "./Header.css";
 
 function Header() {
   return (
     <header className="site-header">
-      <div className="site-title">Wood Chuck</div>
+      <Link to="/" className="site-brand">
+        <img src="/images/logo.jpg" alt="" className="site-logo" />
+        <span className="site-title">Wood Chuck</span>
+      </Link>
 
       <nav className="site-nav">
-        <NavLink to="/" end>
-          Home
-        </NavLink>
+        <NavLink to="/" end>Home</NavLink>
         <NavLink to="/gallery">Gallery</NavLink>
         <NavLink to="/request">Request a Project</NavLink>
       </nav>
