@@ -95,6 +95,16 @@ main {
   background: var(--bark);
   transform: translateY(-2px);
 }
+.btn-outline-dark {
+  background: transparent;
+  border-color: var(--walnut);
+  color: var(--walnut);
+}
+
+.btn-outline-dark:hover {
+  background: rgba(62, 39, 35, 0.1);
+  transform: translateY(-2px);
+}
 
 .btn:active {
   transform: translateY(0) scale(0.96);

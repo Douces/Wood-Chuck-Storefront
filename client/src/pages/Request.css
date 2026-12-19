@@ -1,0 +1,98 @@
+.container.request-page {
+  max-width: 720px;
+}
+
+.request-title {
+  margin: 0 0 0.5rem;
+  color: var(--walnut);
+}
+
+.request-intro {
+  margin: 0 0 1.5rem;
+  color: var(--bark);
+}
+
+.request-card {
+  padding: 2rem;
+  background: var(--cream);
+  border: 2px solid var(--oak);
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.request-gate {
+  text-align: center;
+}
+
+.request-gate h2 {
+  margin: 0 0 0.75rem;
+  color: var(--walnut);
+}
+
+.request-gate p {
+  margin: 0 0 1.5rem;
+}
+
+.gate-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-field label {
+  font-weight: 700;
+  color: var(--walnut);
+}
+
+.form-field input,
+.form-field textarea {
+  padding: 0.7rem 0.9rem;
+  background: #fffaf0;
+  border: 2px solid var(--oak);
+  border-radius: 8px;
+  color: var(--ink);
+  font: inherit;
+}
+
+.form-field textarea {
+  min-height: 160px;
+  resize: vertical;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: 3px solid var(--burnt-orange);
+  outline-offset: 1px;
+}
+
+.form-field [aria-invalid='true'] {
+  border-color: #a12d1c;
+}
+
+.field-error {
+  margin: 0;
+  color: #a12d1c;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.dev-toggle {
+  display: block;
+  margin: 1.5rem auto 0;
+  padding: 0.35rem 0.9rem;
+  background: transparent;
+  border: 2px dashed var(--oak);
+  border-radius: 8px;
+  color: var(--bark);
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
