@@ -65,10 +65,21 @@
   justify-content: center;
   width: 40px;
   height: 40px;
+  padding: 0;
   border-radius: 50%;
   background: var(--bark);
   border: 2px solid var(--oak);
   color: var(--cream);
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.15s ease;
+}
+
+.header-account:hover {
+  border-color: var(--cream);
+}
+
+.header-account:active {
+  transform: scale(0.95);
 }
 
 .header-account svg {
@@ -108,4 +119,57 @@
   outline: 2px solid var(--cream);
   outline-offset: 4px;
   border-radius: 999px;
+}
+.account-menu {
+  position: relative;
+}
+
+/* hidden until the icon is hovered or focused */
+.account-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  min-width: 220px;
+  padding-top: 0.6rem; /* invisible bridge so the menu doesn't close as the mouse moves down */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-6px);
+  transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
+}
+
+.account-menu:hover .account-dropdown,
+.account-menu:focus-within .account-dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.account-dropdown ul {
+  margin: 0;
+  padding: 0.4rem;
+  list-style: none;
+  background: var(--cream);
+  border: 2px solid var(--oak);
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.account-dropdown a {
+  display: block;
+  padding: 0.6rem 0.9rem;
+  border-radius: 8px;
+  color: var(--walnut);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.account-dropdown a:hover,
+.account-dropdown a:focus-visible {
+  background: var(--parchment);
+}
+
+.account-dropdown a:active {
+  background: var(--oak);
+  color: var(--cream);
 }
