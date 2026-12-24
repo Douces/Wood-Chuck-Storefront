@@ -1,9 +1,9 @@
-import { useState } from 'react';
-import { Link } from 'react-router-dom';
-import { useAuth } from '../context/AuthContext';
-import './Request.css';
+import { useState } from "react";
+import { Link } from "react-router-dom";
+import { useAuth } from "../context/AuthContext";
+import "./Request.css";
 
-const emptyForm = { title: '', description: '' };
+const emptyForm = { title: "", description: "" };
 
 function Request() {
   const { user, login, logout } = useAuth();
@@ -20,11 +20,14 @@ function Request() {
         <div className="request-card request-gate">
           <h2>Please log in to send a request</h2>
           <p>
-            An account keeps your request tied to your contact details, so
-            you can follow up on it later.
+            An account keeps your request tied to your contact details, so you
+            can follow up on it later.
           </p>
           <div className="gate-buttons">
-            <Link to="/login" className="btn btn-dark">
+            <Link
+              to="/login"
+              state={{ from: "/request" }}
+              className="btn btn-dark">
               Log in
             </Link>
             <Link to="/register" className="btn btn-outline-dark">
@@ -33,7 +36,13 @@ function Request() {
           </div>
 
           {import.meta.env.DEV && (
-            <button type="button" className="dev-toggle" onClick={login}>
+            <button
+              type="button"
+              className="dev-toggle"
+              onClick={() =>
+                login({ name: "Test User", email: "test@example.com" })
+              }
+            >
               Dev only: simulate login
             </button>
           )}
@@ -50,11 +59,11 @@ function Request() {
   function validate() {
     const newErrors = {};
     if (!form.title.trim()) {
-      newErrors.title = 'Please tell us what you would like made.';
+      newErrors.title = "Please tell us what you would like made.";
     }
     if (form.description.trim().length < 20) {
       newErrors.description =
-        'Please add a bit more detail (at least 20 characters).';
+        "Please add a bit more detail (at least 20 characters).";
     }
     return newErrors;
   }
@@ -67,7 +76,7 @@ function Request() {
     if (Object.keys(newErrors).length > 0) return;
 
     // TEMPORARY: later this will be sent to the Express API
-    console.log('Request submitted:', {
+    console.log("Request submitted:", {
       title: form.title.trim(),
       description: form.description.trim(),
       email: user.email,
@@ -117,7 +126,7 @@ function Request() {
             maxLength={100}
             placeholder="e.g. A walnut dining table"
             aria-invalid={Boolean(errors.title)}
-            aria-describedby={errors.title ? 'title-error' : undefined}
+            aria-describedby={errors.title ? "title-error" : undefined}
           />
           {errors.title && (
             <p id="title-error" className="field-error">
@@ -138,7 +147,7 @@ function Request() {
             placeholder="Describe what you have in mind: size, wood type, style, where it will go, any inspiration."
             aria-invalid={Boolean(errors.description)}
             aria-describedby={
-              errors.description ? 'description-error' : undefined
+              errors.description ? "description-error" : undefined
             }
           />
           {errors.description && (

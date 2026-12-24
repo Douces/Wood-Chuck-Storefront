@@ -40,50 +40,6 @@
   gap: 1rem;
 }
 
-.form-field {
-  display: flex;
-  flex-direction: column;
-  gap: 0.4rem;
-  margin-bottom: 1.5rem;
-}
-
-.form-field label {
-  font-weight: 700;
-  color: var(--walnut);
-}
-
-.form-field input,
-.form-field textarea {
-  padding: 0.7rem 0.9rem;
-  background: #fffaf0;
-  border: 2px solid var(--oak);
-  border-radius: 8px;
-  color: var(--ink);
-  font: inherit;
-}
-
-.form-field textarea {
-  min-height: 160px;
-  resize: vertical;
-}
-
-.form-field input:focus,
-.form-field textarea:focus {
-  outline: 3px solid var(--burnt-orange);
-  outline-offset: 1px;
-}
-
-.form-field [aria-invalid='true'] {
-  border-color: #a12d1c;
-}
-
-.field-error {
-  margin: 0;
-  color: #a12d1c;
-  font-size: 0.9rem;
-  font-weight: 600;
-}
-
 .dev-toggle {
   display: block;
   margin: 1.5rem auto 0;

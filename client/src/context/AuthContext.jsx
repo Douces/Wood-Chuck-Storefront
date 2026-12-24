@@ -6,7 +6,7 @@ const AuthContext = createContext(null);
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
 
-  const login = () => setUser({ name: 'Test User', email: 'test@example.com' });
+  const login = (userData) => setUser(userData);
   const logout = () => setUser(null);
 
   return (
