@@ -150,10 +150,14 @@ main {
 .form-field [aria-invalid='true'] {
   border-color: #a12d1c;
 }
-
 .field-error {
   margin: 0;
   color: #a12d1c;
   font-size: 0.9rem;
   font-weight: 600;
+}
+.field-hint {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--bark);
 }
